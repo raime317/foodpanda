@@ -1,0 +1,331 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba (0,0,0,1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.logo {
+
+     display: flex;
+    align-items: center;
+}
+
+/* right side : buttons + language + bag */
+.nav-icons {
+display: flex;
+align-items: center;
+gap: 25px;
+margin-right: 55px;
+}
+.nav-icons ul {
+display: flex;
+align-items: center;
+gap: 12px;
+list-style: none;
+}
+.nav-icons a {
+    text-decoration: none;
+}
+
+/*logo in button */
+.button1 {
+padding: 10px 22px;
+border: 2px solid #ea317e;
+background: #fff;
+color: #ea317e;
+border-radius: 8px;
+font-size: 15px;
+cursor: pointer;
+}
+.button1:hover {
+background: #fdeaf2;
+}
+/* sign in button */
+.button2 {
+padding: 10px 22px;
+border: 2px solid #ea317e;
+background: #ea317e;
+color: #fff;
+border-radius:  8px;
+font-size:  15px;
+cursor: pointer;
+}
+.button2:hover {
+background: #c9246a;
+
+}
+
+/* language */
+.language {
+display: flex;
+align-items: center;
+gap: 6px;
+font-size: 16px;
+color: #333;
+cursor: pointer;
+}
+
+.shopping-bag:hover
+.language:hover { color: #ea317e;
+
+}
+/*-------- login page buttons ------ */
+.face:hover {
+    background: #f2f2f2; 
+}
+.apple:hover {
+    background: #f2f2f2;
+}
+.signin:hover {
+    background: #fdeaf2;
+}
+/*--------mobile-----*/
+@media (max-width : 768px) {
+.navbar {
+    padding:  0 12px;
+}
+.logo {
+    margin-left:  0;
+}
+.nav-icons {
+gap : 12px;
+margin-right: 0;
+}
+.button1,
+.button2 {
+    padding: 8px 12px ;
+font-size: 13px;
+}
+}
+.login {
+width: 95% ;
+height: auto;
+padding: 20px 0;
+}
+.login button {
+    width: 90%; 
+}
+
+
+
+
+.hero{
+
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap
+}
+
+
+.places{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+align-items: center;
+gap: 15px;
+}
+
+.app-promo {
+    width: calc(100% - 120px) !important;
+}
+
+@media (max-width: 900px) {
+    .app-promo {
+        width: calc(100% - 32px) !important;
+        height: auto !important;
+        min-height: 0;
+        margin: 24px 16px !important;
+        padding: 24px !important;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        overflow: hidden;
+    }
+
+    .app-promo-image {
+        position: static !important;
+        width: 100%;
+    }
+
+    .app-promo-image img {
+        display: block;
+        width: min(100%, 640px);
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .app-promo-copy {
+        padding-left: 0 !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 20px 16px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2rem, 8vw, 2.75rem);
+        line-height: 1.15;
+    }
+
+    .hero > div:last-child {
+        width: 100%;
+    }
+
+    .hero img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 420px;
+        object-fit: cover;
+    }
+
+    .restaurant-heading,
+    .cities-heading {
+        padding: 0 16px;
+    }
+
+    .restaurant-heading h2,
+    .office-heading h2 {
+        margin: 0 !important;
+        font-size: clamp(1.5rem, 6vw, 2rem) !important;
+        line-height: 1.2;
+    }
+
+    .restaurant-banner {
+        height: auto !important;
+        padding-bottom: 1px;
+    }
+
+    .restaurant-banner-image {
+        height: 230px !important;
+        object-fit: cover;
+    }
+
+    .restaurant-card {
+        position: relative !important;
+        inset: auto !important;
+        width: calc(100% - 32px) !important;
+        height: auto !important;
+        min-height: 0;
+        margin: -32px auto 0;
+        padding: 24px;
+        box-sizing: border-box;
+    }
+
+    .cities-heading h1 {
+        font-size: clamp(1.6rem, 6vw, 2.25rem);
+        line-height: 1.2;
+    }
+
+    .places {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+        gap: 14px;
+        padding: 0 16px;
+    }
+
+    .places > div {
+        width: 100% !important;
+        max-width: 320px;
+        height: 200px !important;
+        margin: 0 auto;
+    }
+
+    .places > div img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .mobile {
+        padding: 0 16px;
+    }
+
+    .mobile > h2 {
+        font-size: clamp(1.6rem, 6vw, 2.25rem);
+    }
+
+    .app-promo {
+        width: 100% !important;
+        margin: 24px 0 !important;
+        padding: 20px !important;
+    }
+
+    .app-promo > div:first-child img {
+        width: 110px;
+        height: auto;
+    }
+
+    .app-promo-copy p br {
+        display: none;
+    }
+
+    .office-heading h2 {
+        padding: 0 16px;
+    }
+
+    .office-banner {
+        height: auto !important;
+        padding-bottom: 1px;
+    }
+
+    .office-banner-image {
+        height: 230px !important;
+    }
+
+    .office-card {
+        position: relative !important;
+        inset: auto !important;
+        width: calc(100% - 32px) !important;
+        height: auto !important;
+        margin: -32px auto 0;
+        padding: 16px 20px;
+        box-sizing: border-box;
+    }
+
+    .faq-intro,
+    .faq-new-heading,
+    .faq-item,
+    .faq-ending {
+        width: auto;
+        margin: 28px 16px !important;
+    }
+
+    .faq-new-list {
+        margin: 0 16px !important;
+        padding-left: 22px;
+    }
+
+    .faq-title {
+        margin: 24px 16px !important;
+        font-size: clamp(1.5rem, 6vw, 1.9rem) !important;
+    }
+
+    .faq-question {
+        margin: 0 !important;
+        line-height: 1.4;
+    }
+
+    .faq-answer {
+        margin: 0 16px;
+        line-height: 1.6;
+    }
+}
